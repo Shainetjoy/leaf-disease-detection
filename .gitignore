@@ -37,9 +37,6 @@ ENV/
 .ipynb_checkpoints
 
 # Model files (too large for git - users should train their own)
-*.h5
-*.hdf5
-*.tflite
 *.pb
 *.ckpt
 *.pth
